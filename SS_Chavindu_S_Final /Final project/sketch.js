@@ -54,7 +54,7 @@ function buildGrid() {
 }
 
 // Draw a solid bar at the bottom so the text stays sharp
-// (otherwise the transparent background would blur )
+// (otherwise the transparent background would blur it)
 function drawInstructions() {
   noStroke();
   fill(bgColor[50], bgColor[1], bgColor[2]);
@@ -116,7 +116,7 @@ class Dot {
     }
 
     // 2. Always drift slowly back toward the starting position.
-    // lerp moves a small percentage3% of the remaining distance each frame,
+    // lerp moves a small percentage1.5 of the remaining distance each frame,
     // so the ellipse slows down as it gets closer to home.
     this.x = lerp(this.x, this.homeX, 0.015);
     this.y = lerp(this.y, this.homeY, 0.015);
