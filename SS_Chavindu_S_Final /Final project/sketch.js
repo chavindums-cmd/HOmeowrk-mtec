@@ -118,8 +118,8 @@ class Dot {
     // 2. Always drift slowly back toward the starting position.
     // lerp moves a small percentage3% of the remaining distance each frame,
     // so the ellipse slows down as it gets closer to home.
-    this.x = lerp(this.x, this.homeX, 0.03);
-    this.y = lerp(this.y, this.homeY, 0.03);
+    this.x = lerp(this.x, this.homeX, 0.01);
+    this.y = lerp(this.y, this.homeY, 0.01);
   }
 
   show(c) {
