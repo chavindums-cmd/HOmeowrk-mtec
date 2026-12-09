@@ -81,7 +81,7 @@ function keyPressed() {
       dots[i].reset();
     }
     colorIndex = 0;
-    // a fully opaque background clears all the trails at once
+    // a fully opaque background clears all the trail at once
     background(bgColor[0], bgColor[1], bgColor[2]);
   }
 }
@@ -116,7 +116,7 @@ class Dot {
     }
 
     // 2. Always drift slowly back toward the starting position.
-    // lerp moves a small percentage (3%) of the remaining distance each frame,
+    // lerp moves a small percentage3% of the remaining distance each frame,
     // so the ellipse slows down as it gets closer to home.
     this.x = lerp(this.x, this.homeX, 0.03);
     this.y = lerp(this.y, this.homeY, 0.03);
