@@ -108,8 +108,9 @@ class Dot {
       let dx = (this.x - mouseX) / d;
       let dy = (this.y - mouseY) / d;
 
-      // the closer the mouse, the stronger the push
-      let strength = (pushRadius - d) * 0.9;
+      // the closer the mouse, the stronger the push i initial had this at .5 then .9 felt it was less strong
+      
+      let strength = (pushRadius - d) * 2;
 
       this.x = this.x + dx * strength;
       this.y = this.y + dy * strength;
