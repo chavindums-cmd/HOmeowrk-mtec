@@ -5,7 +5,7 @@
 
 let dots = [];          // array that holds every Dot object
 let spacing = 20;       // distance between ellipses in the grid
-let pushRadius = 80;    // how close the mouse must be to disturb an ellipse
+let pushRadius = 70;    // how close the mouse must be to disturb an ellipse
 
 // colors the ellipses cycle through when you click
 let palette = [
@@ -96,7 +96,7 @@ class Dot {
     this.x = x;       // current position
     this.y = y;
     this.w = 8;       // width
-    this.h = 4;       // height
+    this.h = 8;       // height
   }
 
   update() {
@@ -109,7 +109,7 @@ class Dot {
       let dy = (this.y - mouseY) / d;
 
       // the closer the mouse, the stronger the push
-      let strength = (pushRadius - d) * 0.15;
+      let strength = (pushRadius - d) * 0.9;
 
       this.x = this.x + dx * strength;
       this.y = this.y + dy * strength;
@@ -118,8 +118,8 @@ class Dot {
     // 2. Always drift slowly back toward the starting position.
     // lerp moves a small percentage3% of the remaining distance each frame,
     // so the ellipse slows down as it gets closer to home.
-    this.x = lerp(this.x, this.homeX, 0.01);
-    this.y = lerp(this.y, this.homeY, 0.01);
+    this.x = lerp(this.x, this.homeX, 0.015);
+    this.y = lerp(this.y, this.homeY, 0.015);
   }
 
   show(c) {
