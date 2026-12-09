@@ -86,9 +86,9 @@ function keyPressed() {
   }
 }
 
-// ---------------------------------------------------------------
+
 // Dot class: one ellipse in the grid
-// ---------------------------------------------------------------
+
 class Dot {
   constructor(x, y) {
     this.homeX = x;   // starting position
