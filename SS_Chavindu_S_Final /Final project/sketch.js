@@ -1,13 +1,13 @@
 // Chavindu Samaraweera
-// Traces of Presence
+// Traces of Presence (Coral Surface)
 // A grid of smallellipses or dots that move away from the mouse,
 // leave fading trails, and slowly return to their places.
 
 let dots = [];          // array that holds every Dot object
 let spacing = 20;       // distance between ellipses in the grid
-let pushRadius = 70;    // how close the mouse must be to disturb an ellipse
+let pushRadius = 55;    // how close the mouse must be to disturb an ellipse
 
-// colors the ellipses cycle through when you click
+// colors the elipses cycle through when you click
 let palette = [
   [90, 200, 180],   // blue-green (starting color)
   [170, 140, 230],  // soft violet
@@ -20,14 +20,14 @@ let bgColor = [12, 16, 24];  // dark background
 let infoHeight = 40;         // space at the bottom for the instruction line
 
 function setup() {
-  createCanvas(1000, 1000);
+  createCanvas(800, 800);
   buildGrid();
   background(bgColor[0], bgColor[1], bgColor[2]);
 }
 
 function draw() {
-  // A semi-transparent background lets old frames show through a little,
-  // which creates the fading trails.
+  // A semitrnsparent background lets old frames show through a little,
+  // which creates the fade trails.
   noStroke();
   fill(bgColor[0], bgColor[1], bgColor[2], 35);
   rect(0, 0, width, height);
@@ -42,7 +42,7 @@ function draw() {
   drawInstructions();
 }
 
-// Fill most of the canvas with evenly spaced ellipses
+// Fill most of the square with evenly spaced ellipses
 function buildGrid() {
   dots = [];
   let margin = 30;
@@ -54,10 +54,10 @@ function buildGrid() {
 }
 
 // Draw a solid bar at the bottom so the text stays sharp
-// (otherwise the transparent background would blur it)
+// (otherwise the transparent background would blur )
 function drawInstructions() {
   noStroke();
-  fill(bgColor[0], bgColor[1], bgColor[2]);
+  fill(bgColor[50], bgColor[1], bgColor[2]);
   rect(0, height - infoHeight, width, infoHeight);
 
   fill(200);
